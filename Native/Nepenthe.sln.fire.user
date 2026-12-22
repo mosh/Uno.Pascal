@@ -6,10 +6,12 @@
 	<string>Nepenthe</string>
 	<key>ActiveTarget</key>
 	<string>Echoes</string>
+	<key>CodeBotSplitter</key>
+	<real>183</real>
 	<key>DebugPaneActiveTab</key>
 	<integer>0</integer>
 	<key>DebuggerSplitter</key>
-	<real>40</real>
+	<real>383</real>
 	<key>DebuggerSplitterCollapsed</key>
 	<false/>
 	<key>FinalOutputFileXml_file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Nepenthe.elements_Debug</key>
@@ -27,9 +29,13 @@
 	<key>NavigationPaneActiveTab</key>
 	<integer>0</integer>
 	<key>SelectedNode</key>
-	<string>file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Nepenthe.elements_file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Pascal/Controls.pas</string>
+	<string>file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Nepenthe.elements_file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Start.pas</string>
 	<key>SidePaneActiveTab</key>
 	<integer>0</integer>
+	<key>SideSplitter</key>
+	<real>250</real>
+	<key>SideSplitterCollapsed</key>
+	<false/>
 	<key>ViewMetaData</key>
 	<dict>
 		<key>file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Nepenthe.elements_file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Start.pas</key>
@@ -37,11 +43,11 @@
 			<key>CursorX</key>
 			<integer>0</integer>
 			<key>CursorY</key>
-			<integer>0</integer>
+			<integer>25</integer>
 			<key>ScrollX</key>
 			<real>0.0</real>
 			<key>ScrollY</key>
-			<real>0.0</real>
+			<real>55</real>
 			<key>SelectionCursorUndecided</key>
 			<false/>
 			<key>SelectionEndColumn</key>
@@ -49,7 +55,7 @@
 			<key>SelectionEndLine</key>
 			<integer>0</integer>
 			<key>SelectionIsLinear</key>
-			<false/>
+			<true/>
 			<key>SelectionStartColumn</key>
 			<integer>0</integer>
 			<key>SelectionStartLine</key>
@@ -58,9 +64,9 @@
 		<key>file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Nepenthe.elements_file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Pascal/Controls.pas</key>
 		<dict>
 			<key>CursorX</key>
-			<integer>0</integer>
+			<integer>19</integer>
 			<key>CursorY</key>
-			<integer>0</integer>
+			<integer>17</integer>
 			<key>ScrollX</key>
 			<real>0.0</real>
 			<key>ScrollY</key>
@@ -72,7 +78,7 @@
 			<key>SelectionEndLine</key>
 			<integer>0</integer>
 			<key>SelectionIsLinear</key>
-			<false/>
+			<true/>
 			<key>SelectionStartColumn</key>
 			<integer>0</integer>
 			<key>SelectionStartLine</key>
@@ -80,12 +86,12 @@
 		</dict>
 	</dict>
 	<key>Window_Height</key>
-	<real>1166</real>
+	<real>1171</real>
 	<key>Window_Width</key>
-	<real>1633</real>
+	<real>1668</real>
 	<key>Window_X</key>
-	<real>975</real>
+	<real>612</real>
 	<key>Window_Y</key>
-	<real>153</real>
+	<real>202</real>
 </dict>
 </plist>
