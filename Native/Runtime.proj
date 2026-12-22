@@ -6,12 +6,14 @@
 <EnableDefaultItems>false</EnableDefaultItems>
 </PropertyGroup>
 <ItemGroup>
+<PackageReference Include="Uno.Fonts.Fluent" Version="2.9.4" GeneratePathProperty="true"/>
 <PackageReference Include="Uno.WinUI.Runtime.MacOS" Version="7.0.65"/>
 <PackageReference Include="Uno.WinUI.Composition.Skia" Version="7.0.65"/>
 <PackageReference Include="SkiaSharp.NativeAssets.macOS" Version="4.156.0"/>
 <PackageReference Include="HarfBuzzSharp.NativeAssets.macOS" Version="14.4.0.100"/>
 </ItemGroup>
 <Target Name="Stage" DependsOnTargets="ResolvePackageAssets">
+<Copy SourceFiles="$(PkgUno_Fonts_Fluent)/lib/netstandard1.0/Uno.Fonts.Fluent/Fonts/uno-fluentui-assets.ttf" DestinationFolder="out/Uno.Fonts.Fluent/Fonts" SkipUnchangedFiles="true"/>
 <Copy SourceFiles="@(RuntimeCopyLocalItems);@(NativeCopyLocalItems)" DestinationFolder="out" SkipUnchangedFiles="true"/>
 </Target>
 </Project>

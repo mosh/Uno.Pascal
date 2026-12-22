@@ -3,7 +3,7 @@
 <RootNamespace>Nepenthe</RootNamespace>
 <ProjectGuid>{11005599-D386-4304-985B-62D5D069D062}</ProjectGuid>
 <OutputType>Exe</OutputType><AssemblyName>Nepenthe</AssemblyName>
-<TargetFramework>net10.0</TargetFramework><Mode>Echoes</Mode><OutputPath>Bin</OutputPath>
+<TargetFramework>net10.0</TargetFramework><Mode>Echoes</Mode><OutputPath>out</OutputPath><PostBuildEvent>if [ -f out/Nepenthe.deps.json ]; then mv -f out/Nepenthe.deps.json out/Nepenthe.deps.json.bak; fi</PostBuildEvent>
 </PropertyGroup>
 <ItemGroup><Compile Include="../Pascal/Controls.pas"/><Compile Include="Start.pas"/>
 <Reference Include="Uno.UI"><HintPath>out/Uno.UI.dll</HintPath></Reference>
