@@ -1,0 +1,46 @@
+namespace Deck;
+interface
+uses System, Microsoft.UI.Xaml, Uno.UI.Hosting;
+type
+  Voyage = public class(Application)
+  private
+    fWindow: Window;
+  protected
+    method OnLaunched(args: LaunchActivatedEventArgs); override;
+  public
+    constructor;
+    [STAThread]
+    class method Main;
+  end;
+implementation
+constructor Voyage;
+begin
+  inherited constructor;
+  // Equivalent of the WinUI resources merged in the original App.xaml.
+  Resources.MergedDictionaries.Add(new Microsoft.UI.Xaml.Controls.XamlControlsResources);
+  Console.WriteLine('WinUI control resources loaded');
+end;
+
+method Voyage.OnLaunched(args: LaunchActivatedEventArgs);
+begin
+  var panel := Cockpit.CreateView;
+  panel.HorizontalAlignment := HorizontalAlignment.Center;
+  panel.VerticalAlignment := VerticalAlignment.Center;
+  fWindow := new Window;
+  fWindow.Title := 'Nepenthe | Oxygene';
+  fWindow.Content := panel;
+  fWindow.Activate;
+end;
+
+class method Voyage.Main;
+begin
+  Console.WriteLine('Oxygene startup');
+  var builder := UnoPlatformHostBuilder.Create();
+  builder.App(()->new Voyage());
+  builder.UseMacOS();
+  var host := builder.Build();
+  Console.WriteLine('Uno host built');
+  if Environment.GetEnvironmentVariable('NEPENTHE_CHECK') = '1' then exit;
+  host.Run();
+end;
+end.

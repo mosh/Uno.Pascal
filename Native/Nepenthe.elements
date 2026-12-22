@@ -1,0 +1,11 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<PropertyGroup>
+<RootNamespace>Nepenthe</RootNamespace>
+<ProjectGuid>{11005599-D386-4304-985B-62D5D069D062}</ProjectGuid>
+<OutputType>Exe</OutputType><AssemblyName>Nepenthe</AssemblyName>
+<TargetFramework>net10.0</TargetFramework><Mode>Echoes</Mode><OutputPath>Bin</OutputPath>
+</PropertyGroup>
+<ItemGroup><Compile Include="../Pascal/Controls.pas"/><Compile Include="Start.pas"/>
+<Reference Include="Uno.UI"><HintPath>out/Uno.UI.dll</HintPath></Reference>
+<Reference Include="Uno.UI.Runtime.MacOS"><HintPath>out/Uno.UI.Runtime.MacOS.dll</HintPath></Reference><Reference Include="Uno.UI.FluentTheme"><HintPath>out/Uno.UI.FluentTheme.dll</HintPath></Reference></ItemGroup>
+</Project>
