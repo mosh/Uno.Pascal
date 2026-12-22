@@ -25,7 +25,7 @@
 	<key>LastAutomaticSidebarDensity</key>
 	<integer>1</integer>
 	<key>LastBuildStatusLabel</key>
-	<string>Debugging Nepenthe</string>
+	<string></string>
 	<key>NavigationPaneActiveTab</key>
 	<integer>0</integer>
 	<key>SelectedNode</key>
@@ -64,13 +64,13 @@
 		<key>file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Native/Nepenthe.elements_file:///Users/johnmoshakis/Documents/develop/Uno.Pascal/Uno.Pascal/Pascal/Controls.pas</key>
 		<dict>
 			<key>CursorX</key>
-			<integer>19</integer>
+			<integer>0</integer>
 			<key>CursorY</key>
-			<integer>17</integer>
+			<integer>23</integer>
 			<key>ScrollX</key>
 			<real>0.0</real>
 			<key>ScrollY</key>
-			<real>17</real>
+			<real>0.0</real>
 			<key>SelectionCursorUndecided</key>
 			<false/>
 			<key>SelectionEndColumn</key>
@@ -90,8 +90,8 @@
 	<key>Window_Width</key>
 	<real>1668</real>
 	<key>Window_X</key>
-	<real>612</real>
+	<real>192</real>
 	<key>Window_Y</key>
-	<real>202</real>
+	<real>173</real>
 </dict>
 </plist>
