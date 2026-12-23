@@ -1,4 +1,4 @@
-namespace Deck;
+﻿namespace Deck;
 interface
 uses System, Microsoft.UI.Xaml, Microsoft.UI.Xaml.Controls;
 type
@@ -35,6 +35,7 @@ end;
 
 method Cockpit.CastOff(sender: Object; args: RoutedEventArgs);
 begin
+  System.Diagnostics.Debugger.Break;
   inc(fClicks);
   Console.WriteLine('Oxygene click ' + fClicks.ToString);
   fStatus.Text := 'Under way! Hello from Oxygene.';
