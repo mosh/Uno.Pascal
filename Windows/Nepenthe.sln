@@ -1,0 +1,18 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# RemObjects Water
+Project("{656346d9-4656-40da-a068-22d5425d4639}") = "Nepenthe", "Nepenthe.elements", "{b06395e9-85ca-485f-ba56-98d98264afb1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(RemObjectsSolutionTree) = preSolution
+		ProjectOrder = b06395e9-85ca-485f-ba56-98d98264afb1
+		RootOrder = b06395e9-85ca-485f-ba56-98d98264afb1
+	EndGlobalSection
+EndGlobal

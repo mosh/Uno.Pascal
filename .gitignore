@@ -5,3 +5,5 @@
 Pascal/refs
 Native/Nepenthe.sln.fire.user
 Native/Nepenthe.sln.fire.cache
+*.sln.water.cache
+*.sln.water.user

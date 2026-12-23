@@ -1,0 +1,16 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<PropertyGroup>
+<RootNamespace>Nepenthe</RootNamespace>
+<GeneratePDB>True</GeneratePDB>
+<Optimize>False</Optimize>
+<ProjectGuid>{b06395e9-85ca-485f-ba56-98d98264afb1}</ProjectGuid>
+<OutputType>Exe</OutputType><AssemblyName>Nepenthe</AssemblyName>
+<TargetFramework>net10.0</TargetFramework><Mode>Echoes</Mode><OutputPath>out</OutputPath><ConditionalDefines>WIN32_HOST</ConditionalDefines>
+  <PostBuildEvent>if exist "out\Nepenthe.deps.json" move /Y "out\Nepenthe.deps.json" "out\Nepenthe.deps.json.bak"</PostBuildEvent>
+</PropertyGroup>
+<ItemGroup><Compile Include="../Pascal/Controls.pas"/><Compile Include="../Native/Start.pas"/>
+<Reference Include="Uno.UI"><HintPath>out/Uno.UI.dll</HintPath></Reference>
+<Reference Include="Uno.UI.Runtime.Win32"><HintPath>out/Uno.UI.Runtime.Win32.dll</HintPath></Reference><Reference Include="Uno.UI.FluentTheme"><HintPath>out/Uno.UI.FluentTheme.dll</HintPath></Reference></ItemGroup>
+</Project>
+
+

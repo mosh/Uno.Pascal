@@ -37,7 +37,11 @@ begin
   Console.WriteLine('Oxygene startup');
   var builder := UnoPlatformHostBuilder.Create();
   builder.App(()->new Voyage());
+  {$IFDEF WIN32_HOST}
+  builder.UseWin32();
+  {$ELSE}
   builder.UseMacOS();
+  {$ENDIF}
   var host := builder.Build();
   Console.WriteLine('Uno host built');
   if Environment.GetEnvironmentVariable('NEPENTHE_CHECK') = '1' then exit;
