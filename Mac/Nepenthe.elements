@@ -7,7 +7,10 @@
 <OutputType>Exe</OutputType><AssemblyName>Nepenthe</AssemblyName>
 <TargetFramework>net10.0</TargetFramework><Mode>Echoes</Mode><OutputPath>out</OutputPath><PostBuildEvent>if [ -f out/Nepenthe.deps.json ]; then mv -f out/Nepenthe.deps.json out/Nepenthe.deps.json.bak; fi</PostBuildEvent>
 </PropertyGroup>
-<ItemGroup><Compile Include="../Pascal/Controls.pas"/><Compile Include="Start.pas"/>
+<ItemGroup>
+<EmbeddedResource Include="../.cache/packages/uno.icu-macos/77.4.1/buildTransitive/icudt.dat"><LogicalName>Nepenthe.icudt.dat</LogicalName></EmbeddedResource>
+<EmbeddedResource Include="../Pascal/MainPage.xaml"><LogicalName>Deck.MainPage.xaml</LogicalName></EmbeddedResource>
+<Compile Include="../Pascal/Controls.pas"/><Compile Include="../Pascal/Start.pas"/>
 <Reference Include="Uno.UI"><HintPath>out/Uno.UI.dll</HintPath></Reference>
 <Reference Include="Uno.UI.Runtime.MacOS"><HintPath>out/Uno.UI.Runtime.MacOS.dll</HintPath></Reference><Reference Include="Uno.UI.FluentTheme"><HintPath>out/Uno.UI.FluentTheme.dll</HintPath></Reference></ItemGroup>
 </Project>

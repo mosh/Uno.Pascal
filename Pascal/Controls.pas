@@ -21,21 +21,23 @@ end;
 constructor Cockpit;
 begin
   inherited constructor;
-  Spacing := 16;
-  fStatus := new TextBlock;
-  fStatus.Text := 'Nepenthe is ready.';
-  fStatus.FontSize := 24;
-  fButton := new Button;
-  fButton.Content := 'Cast off';
+  var stream := System.Reflection.Assembly.GetExecutingAssembly().GetManifestResourceStream('Deck.MainPage.xaml');
+  if stream = nil then raise new InvalidOperationException('Missing embedded MainPage.xaml');
+  var layout: StackPanel;
+  using reader := new System.IO.StreamReader(stream) do begin
+    layout := Microsoft.UI.Xaml.Markup.XamlReader.Load(reader.ReadToEnd()) as StackPanel;
+  end;
+  fStatus := layout.FindName('StatusText') as TextBlock;
+  fButton := layout.FindName('CastOffButton') as Button;
+  if (fStatus = nil) or (fButton = nil) then
+    raise new InvalidOperationException('MainPage.xaml requires StatusText and CastOffButton');
   fButton.Click += @CastOff;
-  Children.Add(fStatus);
-  Children.Add(fButton);
-  Console.WriteLine('Oxygene cockpit loaded (v2)');
+  Children.Add(layout);
+  Console.WriteLine('Loaded MainPage.xaml');
 end;
 
 method Cockpit.CastOff(sender: Object; args: RoutedEventArgs);
 begin
-  if System.Diagnostics.Debugger.IsAttached then
   if System.Diagnostics.Debugger.IsAttached then
     System.Diagnostics.Debugger.Break;
   inc(fClicks);
