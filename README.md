@@ -17,17 +17,28 @@ Run the commands below from the repository root. The first build needs NuGet acc
 
 ## macOS
 
-Build and launch from Terminal.
+### Build and run
+
+In Terminal, run this command from the repository root.
 
 ```sh
 ./Mac/launch.command
 ```
 
-To check the build without opening the window, run the following command. This also prepares the dependencies for opening `Mac/Nepenthe.sln` in Fire.
+If you're already in the `Mac/` directory, run `./launch.command`. You can also double-click `launch.command` in Finder.
+
+### Check the build without opening a window
+
+From the repository root, run the launcher in check mode.
 
 ```sh
 NEPENTHE_CHECK=1 ./Mac/launch.command
 ```
+
+### Open in Fire
+
+1. Run the build check above once to prepare the Uno dependencies.
+2. Open `Mac/Nepenthe.sln` in Fire.
 
 ## Windows
 
