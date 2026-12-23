@@ -35,6 +35,12 @@ end;
 class method Voyage.Main;
 begin
   Console.WriteLine('Oxygene startup');
+  // Mirror Uno 7 module initialization when building without Uno.Sdk.
+  var icu := System.Type.GetType('Microsoft.UI.Xaml.Documents.UnicodeText+ICU, Uno.UI', true);
+  var initialize := icu.GetMethod('SetDataAssembly', System.Reflection.BindingFlags.Public or System.Reflection.BindingFlags.Static);
+  if initialize = nil then raise new MissingMethodException('Uno ICU SetDataAssembly');
+  initialize.Invoke(nil, [System.Reflection.Assembly.GetExecutingAssembly()]);
+  Console.WriteLine('Uno ICU initialized');
   var builder := UnoPlatformHostBuilder.Create();
   builder.App(()->new Voyage());
   {$IFDEF WIN32_HOST}
