@@ -1,9 +1,20 @@
+# Local .NET and NuGet caches
 .cache/
+.nuget/packages/
+packages/
+*.nupkg
+*.snupkg
+
+# MSBuild and Elements output
+[Bb]in/
+obj/
+obj-pas/
+out/
+Pascal/refs/
+
+# Finder and Elements IDE state
 .DS_Store
-**/Bin/
-**/obj/
-Pascal/refs
-Native/Nepenthe.sln.fire.user
-Native/Nepenthe.sln.fire.cache
-*.sln.water.cache
-*.sln.water.user
+*.fire.cache
+*.fire.user
+*.water.cache
+*.water.user
